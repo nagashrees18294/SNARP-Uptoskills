@@ -7854,3 +7854,115 @@ button.story-views:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
+
+
+
+
+/* SNARP - Comments and Likes UI Polish */
+
+/* Comments and likes sheet */
+.comments-sheet {
+  overflow: hidden;
+  border-radius: 18px 18px 0 0;
+}
+
+.comments-sheet-head {
+  padding: 16px 18px;
+}
+
+.comments-sheet-head h2 {
+  font-size: 1.05rem;
+}
+
+/* Comment list */
+.comments-sheet-list {
+  gap: 18px;
+  padding: 18px;
+}
+
+.comments-sheet-list .comment-row {
+  min-width: 0;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.comments-sheet-list .comment-row > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.comments-sheet-list .comment-row p {
+  overflow-wrap: anywhere;
+}
+
+/* User names and timestamps */
+.comments-sheet-list .comment-head {
+  flex-wrap: wrap;
+  gap: 5px 8px;
+}
+
+/* Reply thread */
+.reel-thread {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.reel-thread-toggle {
+  margin: 8px 0 0 42px;
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.reel-thread-replies {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 0 24px;
+  padding-left: 12px;
+  border-left: 2px solid var(--border);
+}
+
+.reel-thread-replies .comment-row {
+  padding: 2px 0;
+}
+
+/* Who liked this list */
+.comments-sheet-list .comment-row a {
+  text-decoration: none;
+}
+
+.comments-sheet-list .comment-row a:hover {
+  color: var(--blue);
+}
+
+/* Comment input */
+.comments-sheet-form {
+  padding: 12px 16px;
+}
+
+.comments-sheet-form input {
+  min-height: 42px;
+}
+
+.comments-sheet-form button {
+  min-height: 36px;
+}
+
+/* Mobile layout */
+@media (max-width: 680px) {
+  .comments-sheet-list {
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .reel-thread {
+    padding: 10px;
+  }
+
+  .reel-thread-replies {
+    margin-left: 14px;
+    padding-left: 10px;
+  }
+}
