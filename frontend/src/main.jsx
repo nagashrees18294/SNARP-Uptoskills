@@ -15,3 +15,5 @@ createRoot(document.getElementById('root')).render(
     <App />
   </StrictMode>,
 )
+
+import './post-card-comments-polish.css'
